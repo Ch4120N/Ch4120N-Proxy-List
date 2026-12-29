@@ -4,7 +4,7 @@
 
 # 🌐 Ultimate Free Proxy List 🚀
 
-![Total Alive Proxies](https://img.shields.io/badge/Total%20Alive-6385-brightgreen?style=for-the-badge)
+![Total Alive Proxies](https://img.shields.io/badge/Total%20Alive-6849-brightgreen?style=for-the-badge)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--29-blue?style=for-the-badge)
 ![Update Frequency](https://img.shields.io/badge/Updates-Every%2020%20Min-orange?style=for-the-badge)
 ![Maintainer](https://img.shields.io/badge/Maintained%20By-Ch4120N-purple?style=for-the-badge)
@@ -29,11 +29,11 @@ This repository is actively **Maintained by Ch4120N** and leverages advanced mul
 
 | 📡 Protocol | 🔢 Alive Count | 🔗 Direct Download |
 | :--- | :---: | :--- |
-| **HTTP/HTTPS** | `3,771` | [📥 Download `http.txt`](proxies/http.txt) |
-| **SOCKS4** | `621` | [📥 Download `socks4.txt`](proxies/socks4.txt) |
-| **SOCKS5** | `1,633` | [📥 Download `socks5.txt`](proxies/socks5.txt) |
-| **MTProto** | `360` | [📥 Download `mtproto.txt`](proxies/mtproto.txt) |
-| **🔥 ALL** | **`6,385`** | [📥 Download `all.txt`](proxies/all.txt) |
+| **HTTP/HTTPS** | `4,553` | [📥 Download `http.txt`](proxies/http.txt) |
+| **SOCKS4** | `818` | [📥 Download `socks4.txt`](proxies/socks4.txt) |
+| **SOCKS5** | `1,130` | [📥 Download `socks5.txt`](proxies/socks5.txt) |
+| **MTProto** | `348` | [📥 Download `mtproto.txt`](proxies/mtproto.txt) |
+| **🔥 ALL** | **`6,849`** | [📥 Download `all.txt`](proxies/all.txt) |
 
 > 💡 **Pro Tip:** The `all.txt` files include the protocol scheme (e.g., `socks5://`, `http://`) so you know exactly what protocol each proxy uses!
 
